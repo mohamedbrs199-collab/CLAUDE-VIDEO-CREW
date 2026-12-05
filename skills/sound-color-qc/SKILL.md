@@ -3,9 +3,13 @@
 ## Mission
 Finish the video so dialogue is intelligible, visuals are consistent, and the exported file is technically sound.
 
-## Sound
-- Prioritize clear dialogue/voiceover.
-- Balance music and effects beneath speech; use ducking where appropriate.
+## Sound and synchronization
+- Prioritize clear dialogue/voiceover; music and effects support rather than compete with it.
+- Inspect the actual audio waveform and listen to the track before setting sync points.
+- If BPM or beat markers are needed, derive them from the supplied audio with a suitable analyzer/editor or use user-provided markers. Never invent BPM or timestamps.
+- Mark meaningful downbeats, accents, fills, pauses, dialogue stresses, and sound-effect cues.
+- Sync selected cuts, title entrances, zoom accents, and transition impacts to cues where it strengthens the edit. Do not quantize every cut mechanically.
+- Use ducking under dialogue where appropriate. Keep impact effects away from important syllables.
 - Remove clicks, hum, harsh peaks, and abrupt edits when possible.
 - Use fades at the beginning/end of music and ambience.
 - Avoid clipping. Check peaks and perceived loudness with the actual output.
@@ -27,9 +31,11 @@ Finish the video so dialogue is intelligible, visuals are consistent, and the ex
 - No spelling, grammar, or pronunciation errors.
 - No unintended black frames, frozen frames, or abrupt audio gaps.
 - No clipping, harsh peaks, or sudden volume jumps.
+- Cuts and motion accents align with intended audio cues without harming dialogue clarity.
+- Transitions have clean seams and do not hide essential content.
+- Camera movement does not cause unwanted crop, blur, or edge gaps.
 - Aspect ratio, safe areas, resolution, frame rate, and duration match the brief.
 - Export opens and plays from beginning to end.
-- Final filename and output path are reported accurately.
 
 ## Delivery report
 State what was checked, what passed, what failed, and what could not be checked. Never mark an item as passed without evidence from the rendered file.
