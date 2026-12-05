@@ -26,6 +26,7 @@ Choose motion based on meaning:
 - Kinetic typography for short, high-energy phrases.
 - HUD/data overlays only when the content genuinely involves technical data.
 - Glitch, shake, flash, and whip transitions are accents, not defaults.
+- For moving graphic elements, coordinate with `skills/element-motion/SKILL.md` for keyframed position, scale, rotation, opacity, path motion, parallax, and zoom-in/zoom-out.
 
 ## Motion rules
 - Give each animated element a clear entrance, hold, and exit.
@@ -33,6 +34,7 @@ Choose motion based on meaning:
 - Keep easing consistent and avoid excessive bounce.
 - Use motion blur only when it improves perceived movement.
 - Keep subtitles stable and legible; do not apply distracting animation to every word unless requested.
+- Keep titles and subtitles within safe areas throughout the full animation, not only at the first frame.
 
 ## Deliverables
 Return a style guide, font shortlist with licensing/availability caveats, title/subtitle specs, per-scene motion notes, and a preview checklist. Never claim a font is installed or licensed without verification.
