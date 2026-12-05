@@ -1,42 +1,48 @@
 # Installation
 
 ## Requirements
-- Python 3.10 or newer
+- Claude Code (for automatic project skill discovery)
+- Python 3.10+ for the helper scripts
 - FFmpeg and FFprobe installed and available on PATH
-- Git (optional, for cloning)
-- Claude Code for the repository instruction/skill workflow. Claude Desktop support depends on the Desktop version and whether local files or skills are enabled in that installation.
+- Git (for cloning)
 
 ## Windows 10/11
 1. Install Python 3.10+ from the official Python website. During setup, enable **Add Python to PATH**.
-2. Install FFmpeg using a trusted Windows package source or the official FFmpeg download page.
-3. Add the FFmpeg `bin` directory to the Windows PATH.
-4. Open a new PowerShell window.
-5. Verify:
+2. Install FFmpeg from a trusted source and add its `bin` directory to PATH.
+3. Open a new PowerShell window and verify:
    ```powershell
    py --version
    ffmpeg -version
    ffprobe -version
    ```
-6. Clone the repository:
+4. Clone the repository:
    ```powershell
    git clone https://github.com/mohamedbrs199-collab/CLAUDE-VIDEO-CREW.git
    cd CLAUDE-VIDEO-CREW
    ```
-7. Run a helper, for example:
-   ```powershell
-   py .\tools\media_info.py "C:\Videos\sample.mp4"
-   ```
+5. Open this folder as the project/workspace in Claude Code.
+6. Start a new Claude Code session from this repository folder. Claude Code project skills are located at `.claude/skills/<skill-name>/SKILL.md`.
+7. Ask Claude Code to list the project skills and test one, for example: "Use the creative-director skill to create a 30-second Reel brief."
 
-## macOS
-Install Python 3.10+ and FFmpeg using a trusted package manager, then verify `python3 --version`, `ffmpeg -version`, and `ffprobe -version`. Clone the repository and run scripts with `python3`.
+## macOS and Linux
+Install Git, Python 3.10+, and FFmpeg using trusted sources. Clone the repository, open its root folder in Claude Code, and start a new session from that project.
 
-## Linux
-Install Python 3.10+ and FFmpeg from your distribution's trusted repositories. Verify the same commands, clone the repository, and run scripts with `python3`.
+## Skill format
+Each discoverable skill must be located at:
+```text
+.claude/skills/<skill-name>/SKILL.md
+```
+Each SKILL.md begins with YAML frontmatter:
+```yaml
+---
+name: skill-name
+description: "A short description of when to use this skill."
+---
+```
+The repository retains a legacy `skills/` folder for reference. Claude Code discovery uses the canonical `.claude/skills/` paths.
 
-## Using the skills
-- Keep `CLAUDE.md` at the repository root so Claude Code can use the project instructions.
-- Skill files are stored in `skills/<skill-name>/SKILL.md`. Use them as task-specific production playbooks. If your Claude client does not automatically discover this layout, open the relevant SKILL.md and provide it as context.
-- Do not assume that connecting GitHub alone gives Claude access to local video files. The files must be available through the client's supported file or tool workflow.
+## Other Claude clients
+Do not assume Claude Desktop, Claude.ai, or a GitHub connector automatically imports a repository as Claude Code skills. Their setup and supported integrations differ. If your client cannot discover project skills, provide the relevant SKILL.md as context or use the supported import method for that client.
 
 ## Safety
 - Work on copies of source media.
