@@ -1,12 +1,15 @@
 # CLAUDE-VIDEO-CREW
 
-A structured AI video-production workflow for Claude: creative direction, scripting, storyboards, edit planning, voiceover localization, multilingual typography, sound, color, and quality control.
+A structured AI video-production workflow for Claude: creative direction, scripting, storyboards, edit planning, voiceover localization, multilingual typography, element animation, zoom effects, sound, color, and quality control.
 
 ## What is included
 - `CLAUDE.md`: project-wide production rules and workflow.
-- `skills/`: focused playbooks for creative direction, editing, localization, motion typography, and finishing.
+- `skills/`: focused playbooks for creative direction, editing, localization, motion typography, element movement/zoom, and finishing.
 - `tools/`: small Python/FFmpeg helpers for media inspection, cutting, concatenation, and audio replacement.
 - `workflows/`: repeatable production checklists, starting with short-form Reels.
+
+## Motion and zoom
+The motion-design guidance covers animated position, scale, rotation, opacity, path movement, parallax, reveals, and controlled zoom-in/zoom-out. It provides timing, easing, focal-point, and anti-overuse rules. Actual per-element animation depends on using a video editor or renderer with layered keyframes; the included FFmpeg helpers are not a full motion-graphics editor.
 
 ## Quick start
 1. Read [INSTALL.md](INSTALL.md).
