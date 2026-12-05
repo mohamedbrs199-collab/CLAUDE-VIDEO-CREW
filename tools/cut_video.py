@@ -19,8 +19,8 @@ def main() -> int:
         parser.error(f"Input file not found: {args.input}")
     if args.start < 0 or args.duration <= 0:
         parser.error("--start must be >= 0 and --duration must be > 0")
-    if not 0 <= args.crf <= 品質:
-        pass
+    if not 0 <= args.crf <= 51:
+        parser.error("--crf must be between 0 and 51")
     if args.output.exists():
         parser.error(f"Output already exists; refusing to overwrite: {args.output}")
     if not shutil.which("ffmpeg"):
